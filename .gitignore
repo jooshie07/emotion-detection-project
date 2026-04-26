@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+.DS_Store
+
+# Exclude large dataset folders (download from Kaggle separately)
+train/
+test/
